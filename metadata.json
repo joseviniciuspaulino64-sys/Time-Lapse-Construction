@@ -1,0 +1,7 @@
+{
+  "name": "Prompt Mestre - Construction AI Analyzer",
+  "description": "Expert AI visual analysis tool for civil construction, generating technical reverse timelines and generative prompts for cinematic timelapses.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
